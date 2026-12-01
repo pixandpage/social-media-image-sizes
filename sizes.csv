@@ -1,0 +1,39 @@
+platform,id,type,width,height,aspect_ratio,orientation,resize_tool
+Instagram,ig-square,"Post (square)",1080,1080,1:1,square,https://pixandpage.com/resize-image-for-instagram/
+Instagram,ig-portrait,"Post (portrait)",1080,1350,4:5,portrait,https://pixandpage.com/resize-image-for-instagram/
+Instagram,ig-landscape,"Post (landscape)",1080,566,1.91:1,landscape,https://pixandpage.com/resize-image-for-instagram/
+Instagram,ig-story,"Story / Reels",1080,1920,9:16,portrait,https://pixandpage.com/resize-image-for-instagram/
+Instagram,ig-profile,"Profile photo",320,320,1:1,square,https://pixandpage.com/resize-image-for-instagram/
+Facebook,fb-post,"Post / shared link",1200,630,1.9:1,landscape,https://pixandpage.com/resize-image-for-facebook/
+Facebook,fb-square,"Post (square)",1080,1080,1:1,square,https://pixandpage.com/resize-image-for-facebook/
+Facebook,fb-cover,"Cover photo",851,315,2.7:1,landscape,https://pixandpage.com/resize-image-for-facebook/
+Facebook,fb-profile,"Profile photo",320,320,1:1,square,https://pixandpage.com/resize-image-for-facebook/
+Facebook,fb-story,Story,1080,1920,9:16,portrait,https://pixandpage.com/resize-image-for-facebook/
+Facebook,fb-event,"Event cover",1920,1005,1.91:1,landscape,https://pixandpage.com/resize-image-for-facebook/
+Pinterest,pin-standard,"Pin (2:3)",1000,1500,2:3,portrait,https://pixandpage.com/resize-image-for-pinterest/
+Pinterest,pin-square,"Square pin",1000,1000,1:1,square,https://pixandpage.com/resize-image-for-pinterest/
+Pinterest,pin-long,"Long pin",1000,2100,10:21,portrait,https://pixandpage.com/resize-image-for-pinterest/
+Pinterest,pin-profile,"Profile photo",280,280,1:1,square,https://pixandpage.com/resize-image-for-pinterest/
+LinkedIn,li-post,"Post / shared link",1200,627,1.91:1,landscape,https://pixandpage.com/resize-image-for-linkedin/
+LinkedIn,li-banner,"Profile banner",1584,396,4:1,landscape,https://pixandpage.com/resize-image-for-linkedin/
+LinkedIn,li-profile,"Profile photo",400,400,1:1,square,https://pixandpage.com/resize-image-for-linkedin/
+LinkedIn,li-company,"Company cover",1128,191,5.91:1,landscape,https://pixandpage.com/resize-image-for-linkedin/
+"X (Twitter)",x-post,Post,1600,900,16:9,landscape,https://pixandpage.com/resize-image-for-twitter/
+"X (Twitter)",x-header,Header,1500,500,3:1,landscape,https://pixandpage.com/resize-image-for-twitter/
+"X (Twitter)",x-profile,"Profile photo",400,400,1:1,square,https://pixandpage.com/resize-image-for-twitter/
+YouTube,yt-thumb,Thumbnail,1280,720,16:9,landscape,https://pixandpage.com/youtube-thumbnail-size/
+YouTube,yt-banner,"Channel banner",2560,1440,16:9,landscape,https://pixandpage.com/youtube-thumbnail-size/
+YouTube,yt-profile,"Profile photo",800,800,1:1,square,https://pixandpage.com/youtube-thumbnail-size/
+TikTok,tt-video,"Video / photo post",1080,1920,9:16,portrait,https://pixandpage.com/resize-image-for-tiktok/
+TikTok,tt-profile,"Profile photo",200,200,1:1,square,https://pixandpage.com/resize-image-for-tiktok/
+WhatsApp,wa-dp,"Profile photo",500,500,1:1,square,https://pixandpage.com/resize-image-for-whatsapp/
+WhatsApp,wa-status,Status,1080,1920,9:16,portrait,https://pixandpage.com/resize-image-for-whatsapp/
+Snapchat,sc-story,Story,1080,1920,9:16,portrait,https://pixandpage.com/social-media-image-sizes/
+Documents,passport-eu,"Passport / ID 35×45 mm",413,531,7:9,portrait,https://pixandpage.com/passport-photo-size/
+Documents,passport-us,"Passport 2×2 in (USA)",600,600,1:1,square,https://pixandpage.com/passport-photo-size/
+Documents,photo-3x4,"Photo 3×4 cm",354,472,3:4,portrait,https://pixandpage.com/passport-photo-size/
+Documents,photo-4x6,"Photo 4×6 cm",472,709,1:1.5,portrait,https://pixandpage.com/passport-photo-size/
+Documents,photo-5x6,"Biometric 50×60 mm",591,709,1:1.2,portrait,https://pixandpage.com/passport-photo-size/
+Screens,hd,"Full HD",1920,1080,16:9,landscape,https://pixandpage.com/
+Screens,4k,4K,3840,2160,16:9,landscape,https://pixandpage.com/
+Screens,phone,"Phone wallpaper",1290,2796,1:2.17,portrait,https://pixandpage.com/

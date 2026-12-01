@@ -1,0 +1,389 @@
+{
+    "name": "Social media image sizes",
+    "updated": "2026-12",
+    "unit": "px",
+    "source": "https://pixandpage.com/social-media-image-sizes/",
+    "license": "CC BY 4.0 - credit \"Pix & Page (pixandpage.com)\" with a link",
+    "sizes": [
+        {
+            "platform": "Instagram",
+            "id": "ig-square",
+            "type": "Post (square)",
+            "width": 1080,
+            "height": 1080,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/resize-image-for-instagram/"
+        },
+        {
+            "platform": "Instagram",
+            "id": "ig-portrait",
+            "type": "Post (portrait)",
+            "width": 1080,
+            "height": 1350,
+            "aspect_ratio": "4:5",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/resize-image-for-instagram/"
+        },
+        {
+            "platform": "Instagram",
+            "id": "ig-landscape",
+            "type": "Post (landscape)",
+            "width": 1080,
+            "height": 566,
+            "aspect_ratio": "1.91:1",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/resize-image-for-instagram/"
+        },
+        {
+            "platform": "Instagram",
+            "id": "ig-story",
+            "type": "Story / Reels",
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": "9:16",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/resize-image-for-instagram/"
+        },
+        {
+            "platform": "Instagram",
+            "id": "ig-profile",
+            "type": "Profile photo",
+            "width": 320,
+            "height": 320,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/resize-image-for-instagram/"
+        },
+        {
+            "platform": "Facebook",
+            "id": "fb-post",
+            "type": "Post / shared link",
+            "width": 1200,
+            "height": 630,
+            "aspect_ratio": "1.9:1",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/resize-image-for-facebook/"
+        },
+        {
+            "platform": "Facebook",
+            "id": "fb-square",
+            "type": "Post (square)",
+            "width": 1080,
+            "height": 1080,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/resize-image-for-facebook/"
+        },
+        {
+            "platform": "Facebook",
+            "id": "fb-cover",
+            "type": "Cover photo",
+            "width": 851,
+            "height": 315,
+            "aspect_ratio": "2.7:1",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/resize-image-for-facebook/"
+        },
+        {
+            "platform": "Facebook",
+            "id": "fb-profile",
+            "type": "Profile photo",
+            "width": 320,
+            "height": 320,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/resize-image-for-facebook/"
+        },
+        {
+            "platform": "Facebook",
+            "id": "fb-story",
+            "type": "Story",
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": "9:16",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/resize-image-for-facebook/"
+        },
+        {
+            "platform": "Facebook",
+            "id": "fb-event",
+            "type": "Event cover",
+            "width": 1920,
+            "height": 1005,
+            "aspect_ratio": "1.91:1",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/resize-image-for-facebook/"
+        },
+        {
+            "platform": "Pinterest",
+            "id": "pin-standard",
+            "type": "Pin (2:3)",
+            "width": 1000,
+            "height": 1500,
+            "aspect_ratio": "2:3",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/resize-image-for-pinterest/"
+        },
+        {
+            "platform": "Pinterest",
+            "id": "pin-square",
+            "type": "Square pin",
+            "width": 1000,
+            "height": 1000,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/resize-image-for-pinterest/"
+        },
+        {
+            "platform": "Pinterest",
+            "id": "pin-long",
+            "type": "Long pin",
+            "width": 1000,
+            "height": 2100,
+            "aspect_ratio": "10:21",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/resize-image-for-pinterest/"
+        },
+        {
+            "platform": "Pinterest",
+            "id": "pin-profile",
+            "type": "Profile photo",
+            "width": 280,
+            "height": 280,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/resize-image-for-pinterest/"
+        },
+        {
+            "platform": "LinkedIn",
+            "id": "li-post",
+            "type": "Post / shared link",
+            "width": 1200,
+            "height": 627,
+            "aspect_ratio": "1.91:1",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/resize-image-for-linkedin/"
+        },
+        {
+            "platform": "LinkedIn",
+            "id": "li-banner",
+            "type": "Profile banner",
+            "width": 1584,
+            "height": 396,
+            "aspect_ratio": "4:1",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/resize-image-for-linkedin/"
+        },
+        {
+            "platform": "LinkedIn",
+            "id": "li-profile",
+            "type": "Profile photo",
+            "width": 400,
+            "height": 400,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/resize-image-for-linkedin/"
+        },
+        {
+            "platform": "LinkedIn",
+            "id": "li-company",
+            "type": "Company cover",
+            "width": 1128,
+            "height": 191,
+            "aspect_ratio": "5.91:1",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/resize-image-for-linkedin/"
+        },
+        {
+            "platform": "X (Twitter)",
+            "id": "x-post",
+            "type": "Post",
+            "width": 1600,
+            "height": 900,
+            "aspect_ratio": "16:9",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/resize-image-for-twitter/"
+        },
+        {
+            "platform": "X (Twitter)",
+            "id": "x-header",
+            "type": "Header",
+            "width": 1500,
+            "height": 500,
+            "aspect_ratio": "3:1",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/resize-image-for-twitter/"
+        },
+        {
+            "platform": "X (Twitter)",
+            "id": "x-profile",
+            "type": "Profile photo",
+            "width": 400,
+            "height": 400,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/resize-image-for-twitter/"
+        },
+        {
+            "platform": "YouTube",
+            "id": "yt-thumb",
+            "type": "Thumbnail",
+            "width": 1280,
+            "height": 720,
+            "aspect_ratio": "16:9",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/youtube-thumbnail-size/"
+        },
+        {
+            "platform": "YouTube",
+            "id": "yt-banner",
+            "type": "Channel banner",
+            "width": 2560,
+            "height": 1440,
+            "aspect_ratio": "16:9",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/youtube-thumbnail-size/"
+        },
+        {
+            "platform": "YouTube",
+            "id": "yt-profile",
+            "type": "Profile photo",
+            "width": 800,
+            "height": 800,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/youtube-thumbnail-size/"
+        },
+        {
+            "platform": "TikTok",
+            "id": "tt-video",
+            "type": "Video / photo post",
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": "9:16",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/resize-image-for-tiktok/"
+        },
+        {
+            "platform": "TikTok",
+            "id": "tt-profile",
+            "type": "Profile photo",
+            "width": 200,
+            "height": 200,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/resize-image-for-tiktok/"
+        },
+        {
+            "platform": "WhatsApp",
+            "id": "wa-dp",
+            "type": "Profile photo",
+            "width": 500,
+            "height": 500,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/resize-image-for-whatsapp/"
+        },
+        {
+            "platform": "WhatsApp",
+            "id": "wa-status",
+            "type": "Status",
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": "9:16",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/resize-image-for-whatsapp/"
+        },
+        {
+            "platform": "Snapchat",
+            "id": "sc-story",
+            "type": "Story",
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": "9:16",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/social-media-image-sizes/"
+        },
+        {
+            "platform": "Documents",
+            "id": "passport-eu",
+            "type": "Passport / ID 35×45 mm",
+            "width": 413,
+            "height": 531,
+            "aspect_ratio": "7:9",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/passport-photo-size/"
+        },
+        {
+            "platform": "Documents",
+            "id": "passport-us",
+            "type": "Passport 2×2 in (USA)",
+            "width": 600,
+            "height": 600,
+            "aspect_ratio": "1:1",
+            "orientation": "square",
+            "resize_tool": "https://pixandpage.com/passport-photo-size/"
+        },
+        {
+            "platform": "Documents",
+            "id": "photo-3x4",
+            "type": "Photo 3×4 cm",
+            "width": 354,
+            "height": 472,
+            "aspect_ratio": "3:4",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/passport-photo-size/"
+        },
+        {
+            "platform": "Documents",
+            "id": "photo-4x6",
+            "type": "Photo 4×6 cm",
+            "width": 472,
+            "height": 709,
+            "aspect_ratio": "1:1.5",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/passport-photo-size/"
+        },
+        {
+            "platform": "Documents",
+            "id": "photo-5x6",
+            "type": "Biometric 50×60 mm",
+            "width": 591,
+            "height": 709,
+            "aspect_ratio": "1:1.2",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/passport-photo-size/"
+        },
+        {
+            "platform": "Screens",
+            "id": "hd",
+            "type": "Full HD",
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": "16:9",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/"
+        },
+        {
+            "platform": "Screens",
+            "id": "4k",
+            "type": "4K",
+            "width": 3840,
+            "height": 2160,
+            "aspect_ratio": "16:9",
+            "orientation": "landscape",
+            "resize_tool": "https://pixandpage.com/"
+        },
+        {
+            "platform": "Screens",
+            "id": "phone",
+            "type": "Phone wallpaper",
+            "width": 1290,
+            "height": 2796,
+            "aspect_ratio": "1:2.17",
+            "orientation": "portrait",
+            "resize_tool": "https://pixandpage.com/"
+        }
+    ]
+}
